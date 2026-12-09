@@ -2,7 +2,7 @@ import streamlit as st
 from toolbox.YW_grade_calculator import valid_weights, calculate_grade, required_grade
 
 st.title("Grade Calculator")
-st.caption("Yile Wang")
+st.caption("by Yile Wang")
 
 st.write("Enter the weights and grades for your course.")
 
