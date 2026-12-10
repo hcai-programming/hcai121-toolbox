@@ -19,7 +19,9 @@ if not game.over():
             st.error(f"'{word}' is not in the word list.")
 
 for guess, feedback in game.history:
-    st.write("  ".join(BOXES[status] + " " + letter.upper() for letter, status in feedback))
+    st.write(
+        "  ".join(BOXES[status] + " " + letter.upper() for letter, status in feedback)
+    )
 
 if game.won():
     st.success(f"You got it in {len(game.history)} guesses!")
