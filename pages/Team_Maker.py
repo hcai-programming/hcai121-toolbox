@@ -4,7 +4,7 @@ from toolbox.team_maker import make_teams, parse_names
 st.set_page_config(page_title="Team Maker", page_icon="👥")
 
 st.title("Team Maker")
-st.caption("by Your Name")
+st.caption("William Kinyashi")
 
 st.write("Enter a list of names and choose a team size to generate random groups.")
 
